@@ -1,0 +1,12 @@
+{
+  "name": "japan-postcode-api",
+  "version": "1.0.0",
+  "description": "Lấy thông tin location Nhật Bản qua postcode",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
